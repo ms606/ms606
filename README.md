@@ -88,9 +88,7 @@ I enjoy working across the stack, untangling complex technical issues, improving
     <img src="https://img.shields.io/badge/GitHub-ms606-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile">
   </a>
 </p>
-
 ---
-
 ### 📊 GitHub Stats
 
 <div align="center">
