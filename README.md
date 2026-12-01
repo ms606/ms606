@@ -3,8 +3,11 @@
 <h3 align="center">Software Engineer | AI-Powered Products, TypeScript, Node.js, Databases & Cloud</h3>
 
 <p align="center">
-  I build AI-powered applications, full-stack SaaS products, and reliable software integrations.<br>
-  I also help turn AI-generated prototypes and existing codebases into maintainable, production-ready applications.
+I'm a software engineer with 7+ years of experience building full-stack applications, database-driven systems, business platforms and AI-powered solutions.
+My work sits at the intersection of software engineering, product development and business operations. I enjoy taking complex business requirements, breaking them into practical technical solutions, and driving their implementation from concept to delivery.
+My experience spans full-stack development, database architecture, API integrations, cloud infrastructure, workflow automation, analytics and AI integrations.
+I also bring hands-on experience managing the development of complex business platforms, coordinating functionality across multiple operational domains, and translating business needs into scalable software solutions.
+Currently exploring: AI engineering, agentic systems, distributed systems, database infrastructure and system design.
 </p>
 
 <p align="center">
